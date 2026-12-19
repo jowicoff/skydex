@@ -1,9 +1,8 @@
 ---
 id: asassn-24fw-gaia-dr4
 name: ASASSN-24fw
-short_description: Can a faint companion of 0.080 solar masses or less explain the motion measured by Gaia?
-claim: For ASASSN-24fw, a single faint companion of at most 0.080 solar masses fails a continuous all-period test under the stated host, light, parallax and error
-  assumptions.
+short_description: Gaia disfavors a single faint companion of at most 0.080 solar masses, depending on how errors are shared.
+claim: Under the stated assumptions, the Gaia motion disfavors a single faint companion of at most 0.080 solar masses at any bound orbital period. The result is sensitive to correlated errors.
 claim_type: constraint
 kind: Astrometric binary candidate
 uat:
@@ -546,26 +545,30 @@ known_check:
   result: Known occultation and catalogued acceleration. A stellar companion has been proposed. This contribution tests a specified mass range over all bound periods.
     VSX and ZTF match the variable. NED labels a coincident WISE source QSO without a listed redshift. The stellar spectra and Gaia parallax support the stellar identification.
     OpenAlex was rate limited. TNS and SIMBAD were unavailable. No priority claim for the object or stellar hypothesis.
-reported_to: Preliminary analysis. No formal discovery report.
+reported_to: Preliminary Zenodo research note and data, 2026-12-19, doi:10.5281/zenodo.25427897.
 ---
 
 ## Plain-language summary
 
-Before ASASSN-24fw faded for several months, Gaia had already seen its position curve across the sky. I tested whether a faint, low-mass companion could account for that bend without assuming how long it takes to orbit.
+Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. The measurements argue against a single faint companion with at most 8% of the Sun’s mass causing that bend. The evidence weakens if observations close in time share larger errors.
 
 ## Introduction
 
-[Forés-Toribio et al.](https://arxiv.org/abs/2507.03080) proposed a stellar companion, and the Gaia DR4 acceleration and resolved-pair solutions already describe the motion. With [Çetin’s work on partial orbits](https://arxiv.org/abs/2612.02630) as a methodological precedent, I tested a single faint companion of at most 0.080 solar masses across all bound periods, eccentricities, phases and viewing directions.
+[Forés-Toribio et al.](https://arxiv.org/abs/2507.03080) proposed a stellar companion. [Shah et al.](https://arxiv.org/abs/2511.02581) modelled the eclipse with rings around a substellar companion. [Gaia DR4](https://arxiv.org/abs/2612.06191) already lists acceleration and resolved-pair solutions. Building on [Çetin’s work on partial orbits](https://arxiv.org/abs/2612.02630), I tested the low-mass alternative across all bound periods, eccentricities, phases and viewing directions.
 
 ## Methods
 
-I combined 639 accepted Gaia along-scan measurements into 73 visits, fitted position, proper motion and colour, and included annual parallax in the orbital test. I assumed a primary of at least 1.18 solar masses, a constant secondary light fraction no larger than twice its mass fraction and an additive parallax correction no greater than +0.085 mas. Two numerical implementations bounded the possible orbital signal over continuous ranges, with an extra independent 20 µas per visit and a Gaussian offset shared within each of 33 groups separated by gaps over four days.
+I retrieved [Gaia mission](https://arxiv.org/abs/1609.04153) measurements from the [ESA archive](https://gea.esac.esa.int/archive/), using [DR4 epoch astrometry for source 3152916838954800512](https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=3152916838954800512&RELEASE=Gaia+DR4&FORMAT=CSV&DATA_STRUCTURE=DATAMODEL_STANDARD). Six of 79 visits had no accepted measurements. I averaged 639 accepted along-scan measurements over 73 visits. Gaps over four days divided them into 33 groups.
+
+I assumed a primary mass of at least 1.18 solar masses and a constant companion light fraction no greater than twice its fraction of the total mass. For this sensitivity test I allowed an upward correction of at most 0.085 milliarcseconds to the annual parallax. Alongside formal errors, the Gaussian model adds 20 microarcseconds (µas) independently per visit and one shared offset per group.
 
 ## Results
 
-The graph shows along-scan residuals before and after adding quadratic and cubic sky motion. With the visit floor alone, the weighted residual sum fell from 907.24 to 48.08. In a separate orbital test, the following upper bounds use the full 68-dimensional space left after fitting five nuisance terms.
+The graph compares residuals from linear and cubic motion, both including parallax. With formal errors and the 20 µas visit term, the weighted sum of squared residuals fell from 907.24 to 48.08. The bars show input uncertainties.
 
-| Extra group RMS | Minimum squared mismatch exceeds | Conditional tail bound |
+Two implementations of the same argument bound the orbital signal separately from these fits. Fitting position, proper motion and colour leaves 68 degrees of freedom. The table gives upper bounds on the chance of a mismatch this large under the specified low-mass model, before any field correction.
+
+| Shared error per group (RMS) | Squared mismatch exceeds | Conditional tail bound |
 |---|---:|---:|
 | 11 µas | 110.25 | 0.091% |
 | 15 µas | 98.208 | 0.969% |
@@ -573,4 +576,8 @@ The graph shows along-scan residuals before and after adding quadratic and cubic
 
 ## Discussion
 
-Of 587 usable comparison stars, the 541 new controls gave a typical shared scatter of 9.9 µas when both extra noise terms were estimated together (star resampling range 7.2–11.7 µas). The exclusion held at 5% after all 16 trial field corrections at 11 µas, while nine corrections made it inconclusive at 20 µas. A useful independent check would test whether a [correlated shift](https://arxiv.org/abs/2612.03167) specific to this image, including effects of the 2.97 arcsec neighbor, could mimic the curvature over years. The result does not determine a mass or identify what caused the eclipse.
+Of 619 comparison stars, 29 had fewer than 32 usable visits and three had too few within-group contrasts. Of the 587 retained, 46 had been examined before. The 541 new stars gave a median shared scatter of 9.9 µas when both error terms varied (resampling range 7.2–11.7 µas). The median fell to zero when the independent term was fixed at 20 µas.
+
+I subtracted median shifts from nearby stars, requiring at least five matches per visit. At 11 µas, all 16 eligible trial corrections disfavored the low-mass model at the 5% level. At 20 µas, only seven did. These trials reuse observations and treat corrections as exact. A [correlated shift](https://arxiv.org/abs/2612.03167) specific to this star, possibly involving its 2.97″ neighbor, could mimic orbital motion. The tail bounds cannot tell us how likely a companion is or what caused the dimming.
+
+Use `--cover` to repeat the orbital search. The [research note and full data](https://doi.org/10.5281/zenodo.25427897) include the field analysis. Follow `README.md` and run `bash analyse.sh` in a fresh extraction.

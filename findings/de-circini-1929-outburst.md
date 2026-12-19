@@ -1,8 +1,8 @@
 ---
 id: de-circini-1929-outburst
 name: DE Circini and the 1929 outburst on Harvard plates
-short_description: Four Harvard plates from 1929 show an outburst near the position of Nova Circini 2003.
-claim: The March–April 1929 outburst is positionally consistent with an earlier eruption of DE Circini, although the association remains uncertain.
+short_description: Harvard plates show a 1929 outburst near DE Circini. Conflicting positions leave recurrence uncertain.
+claim: The 1929 position favors the proposed counterpart of DE Circini. Monard’s published 2003 position favors a neighboring star, leaving a common origin uncertain.
 claim_type: precovery
 kind: Candidate recurrent nova
 uat:
@@ -32,7 +32,7 @@ identifiers:
 - Gaia DR4 5875274742759861632
 summary_rows:
 - label: March 15
-  value: B > 15.5
+  value: B > 15.5 (approx.)
   dim: MF12900
 - label: March 19
   value: B ≈ 10.3 ± 0.3
@@ -42,7 +42,7 @@ summary_rows:
   dim: three plates
 - label: April offset
   value: 0.33″
-  dim: from P, nominal source
+  dim: from proposed counterpart
 - label: Eruption spacing
   value: 74.6 yr
   dim: if the same system
@@ -111,22 +111,28 @@ reported_to: Zenodo preprint and supplement, 2026-12-17, doi:10.5281/zenodo.2532
 
 ## Plain-language summary
 
-Harvard photographs show a star brightening by more than five magnitudes in under four days, close to the site of a nova observed in 2003. If the same star erupted both times, the two events were 74.6 years apart.
+A star brightened sharply in March 1929 near the site of a nova seen in 2003. The events could mark two eruptions of one system 74.6 years apart. Monard’s published position for the 2003 nova lies closer to a neighboring star.
 
 ## Introduction
 
-William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An October 11 spectrum showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate, but [earlier searches](https://arxiv.org/abs/2511.04787) reported no prior eruption. The [17 December 2026 preprint and data](https://doi.org/10.5281/zenodo.25320973) identify the 1929 event.
+William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. The [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the 1929 event.
 
 ## Methods
 
-The search compared [Boyden plates](https://dasch.cfa.harvard.edu/dr7/data-products/) against quiet exposures and calibrated the trailed [March 19 image](https://starglass.cfa.harvard.edu/plate/rb00213) against similarly bright stars. On [March 15](https://starglass.cfa.harvard.edu/plate/mf12900), all 320 injected profiles (14.85 < B ≤ 15.85) exceeded the 99.5th percentile of 1,800 background trials and 288 were recovered within 3″. In each of three April subtractions the strongest peak in the 17.3′ field fell within 12″ of the target, unlike the 1930 control. This preselected field cannot yield a blind false-alarm probability.
+I used [Gaia](https://arxiv.org/abs/1609.04153) positions and [DR4](https://arxiv.org/abs/2612.06191) proper motions to account for stellar motion. I compared [Boyden plates](https://dasch.cfa.harvard.edu/dr7/data-products/) with quiet exposures and calibrated the trailed [March 19 image](https://starglass.cfa.harvard.edu/plate/rb00213) against stars of similar brightness. On [March 15](https://starglass.cfa.harvard.edu/plate/mf12900), all 320 simulated stars (14.85 < B ≤ 15.85) exceeded the 99.5th percentile of 1,800 background trials. Of these, 288 were recovered within 3″. Subtracting reference images placed the strongest peak in the 17.3′ field within 12″ of the target on each of three April plates. The 1930 control showed no such coincidence. The field was preselected, so the test cannot give a blind false-alarm probability.
 
 ## Results
 
-The source rose from fainter than photographic B ≈ 15.5 on March 15 to 10.3 ± 0.3 on March 19 and faded to 13.7 ± 0.3 on April 3–4. These are working allowances with shared April calibration uncertainty. The mean position on [MF12944](https://starglass.cfa.harvard.edu/plate/mf12944), [MF12945](https://starglass.cfa.harvard.edu/plate/mf12945) and [MF12956](https://starglass.cfa.harvard.edu/plate/mf12956) lies 0.33″ from the nominal counterpart P and 1.73″ from its northwestern neighbor (Gaia DR4 5875274747102303616). The 68th-percentile residual for 92 isolated controls is 0.64″.
+On March 15 the star was undetected to a photographic limit near B = 15.5. It reached B = 10.3 ± 0.3 on March 19 and faded to B = 13.7 ± 0.3 by April 3–4. These working allowances include a shared April calibration uncertainty.
+
+Four plates give the main detections. The graph includes a fifth, supporting detection on [April 6](https://starglass.cfa.harvard.edu/plate/rb00245). The first two April exposures were 47 minutes apart and nearly overlap in the graph. The [two-panel figure](https://raw.githubusercontent.com/macrogrants/skydex/5cedc8930729a9d4db2a58fcc46b79a1c514a247/findings/assets/de-circini-1929-outburst/measurements.png) also shows five limits and the positions.
+
+The mean position on [MF12944](https://starglass.cfa.harvard.edu/plate/mf12944), [MF12945](https://starglass.cfa.harvard.edu/plate/mf12945) and [MF12956](https://starglass.cfa.harvard.edu/plate/mf12956) lies 0.33″ from the proposed counterpart (P) and 1.73″ from its northwestern neighbor (Gaia DR4 5875274747102303616). The 68th percentile of 92 isolated comparison-star offsets is 0.64″.
 
 ## Discussion
 
-[Monard’s published position](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) favors the neighbor. Registering his [archived display](https://warp.ndl.go.jp/web/20140509164358/http://vsnet.kusastro.kyoto-u.ac.jp/vsnet/Novae/ncir03.html) instead gives a position difference between epochs of 0.67″ relative to P, against a paired control scale of 0.74″. The display lacks an exposure header, and no 1929 spectrum is known. Original 2003 frames could test the association. Recurrence remains provisional.
+[Monard’s published coordinates](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) lie 1.46″ from P and 1.05″ from the neighbor. His [archived display](https://warp.ndl.go.jp/web/20140509164358/http://vsnet.kusastro.kyoto-u.ac.jp/vsnet/Novae/ncir03.html) gives a different result. After allowing for P’s motion, the two events lie 0.67″ apart. Pairing the 92 plate offsets with 36 display offsets gives a 68th percentile of 0.74″. Because these pairs reuse stars, this scale measures scatter and cannot establish common identity.
+
+The script takes the measured display offset as input. It appears in the first data row of `derived/oct2003_models.csv` in the [supplement](https://doi.org/10.5281/zenodo.25320973). Its README identifies `mon1.gif`. The display lacks an exposure header, and no 1929 spectrum is known. Original 2003 frames could test the association.
 
 [Joshua Wicoff](https://orcid.org/0009-0004-8884-2305), Independent Researcher, directed this investigation. OpenAI ChatGPT helped search the archives, identify the event, design and run tests, interpret measurements, draw figures and draft the text.

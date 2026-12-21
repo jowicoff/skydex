@@ -15,7 +15,7 @@ images:
   cutout: null
   fov_arcsec: 60
   survey: auto
-  figure: findings/assets/tabby-q13-coverage/comparison.png
+  figure: https://raw.githubusercontent.com/jowicoff/skydex/807c1b10f4cd22e05e9df54a84a506533c1c20ef/findings/assets/tabby-q13-coverage/comparison.png
   figure_caption: "The orange TESS points fall by about 1.15% at the center. The blue Kepler points stay near zero change, with 39 of 42 measurements retained in the shaded 20.69 hours. Below, the shaded exposure numbers span those 42 observations. All 633 wheel 4 readings assigned to them report zero."
 coords:
   ra_deg: 301.564377
@@ -46,7 +46,7 @@ known_check:
   date: "2026-12-20"
   sources: ["MNRAS", "arXiv", "OpenAlex", "Skydex", "Mysteries Department", "GitHub", "ExoFOP", "NASA Exoplanet Archive", "VSX via VizieR", "Zenodo"]
   result: "Published Kepler null and later coverage screens predate this audit. No equivalent target-specific telemetry and recurrence comparison located. SIMBAD unavailable. ADS and global code searches incomplete. Priority uncertain."
-reported_to: "not yet"
+reported_to: "Zenodo technical note and data, 2026-12-19, doi:10.5281/zenodo.25438184. The DR25 flag discrepancy was reported to MAST on 2026-12-19. Clarification is pending."
 ---
 
 ## Plain-language summary
@@ -75,3 +75,5 @@ Requiring zero flags removes all 42 measurements in the adopted 20.69 hours, whi
 ## Discussion
 
 These measurements strongly disfavor an equally deep, on-time repeat of the same shape in Kepler’s band. The two selected controls match only some observing conditions, and the measured spans give no statistical depth limit. A different color response, timing shift or compensating brightening could hide an event, leaving the companion question open. Independent pixel analysis could test whether instrumental effects can mask a roughly 1% dip.
+
+The [light curves and six-file reproduction package](https://joshuawicoff.com/tabbys-star/) accompany the [technical note and data](https://doi.org/10.5281/zenodo.25438184).

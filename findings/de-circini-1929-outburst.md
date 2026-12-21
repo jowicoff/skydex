@@ -17,7 +17,7 @@ coords:
   ra_deg: 229.46953907126
   dec_deg: -61.9545167492
 images:
-  figure: findings/assets/de-circini-1929-outburst/measurements.png
+  figure: https://raw.githubusercontent.com/jowicoff/skydex/197d38978be776c4df5f78bf8927347f7ef7b8c9/findings/assets/de-circini-1929-outburst/measurements.png
   figure_caption: Left, ten plate detections and limits. Right, the April centroid and the 2003 display fit in coordinates relative to P at each epoch. The dashed circle gives the 68th percentile for isolated controls. The interactive plot shows detections only.
   cutout: null
   fov_arcsec: 90
@@ -115,7 +115,7 @@ A star brightened sharply in March 1929 near the site of a nova seen in 2003. Th
 
 ## Introduction
 
-William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. The [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the 1929 event.
+William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. The [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the [1929 plate measurements](https://joshuawicoff.com/de-circini/).
 
 ## Methods
 

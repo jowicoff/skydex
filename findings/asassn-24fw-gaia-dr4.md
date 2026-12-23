@@ -1,8 +1,8 @@
 ---
 id: asassn-24fw-gaia-dr4
 name: ASASSN-24fw
-short_description: Gaia disfavors a single faint companion of at most 0.080 solar masses, depending on how errors are shared.
-claim: Under the stated assumptions, the Gaia motion disfavors a single faint companion of at most 0.080 solar masses at any bound orbital period. The result is sensitive to correlated errors.
+short_description: Gaia disfavors a faint companion ≤0.080 solar masses as the sole cause of ASASSN-24fw’s acceleration at any bound period
+claim: Under the adopted model, Gaia disfavors a single faint companion of at most 0.080 solar masses as the sole cause of the acceleration across all bound periods, eccentricities, phases and viewing directions. The result is sensitive to correlated measurement errors.
 claim_type: constraint
 kind: Astrometric binary candidate
 uat:
@@ -550,7 +550,7 @@ reported_to: Preliminary Zenodo research note and data, 2026-12-19, doi:10.5281/
 
 ## Plain-language summary
 
-Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. The measurements argue against a single faint companion with at most 8% of the Sun’s mass causing that bend. The evidence weakens if observations close in time share larger errors.
+Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. I tested whether a single faint companion with at most 8% of the Sun’s mass could cause the entire bend. Across all bound orbital periods, the measurements argue against that explanation under the adopted model. The evidence weakens if observations close in time share larger errors.
 
 ## Introduction
 
